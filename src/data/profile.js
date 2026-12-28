@@ -33,9 +33,9 @@ export const profile = {
     tags: ['C++20', 'Qt 6', 'CMake', 'Linux'],
     image: {
       src: '/shots/sift.webp',
-      width: 1000,
-      height: 700,
-      alt: 'sift showing a successful GET request with a formatted JSON response',
+      width: 1184,
+      height: 782,
+      alt: 'sift showing request history beside a POST request and a search inside its JSON response',
     },
     links: [{ label: 'Source on GitHub', href: 'https://github.com/xlr8abhi/sift' }],
   },
